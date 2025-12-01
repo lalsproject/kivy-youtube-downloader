@@ -1,0 +1,68 @@
+===========================================
+  YOUTUBE DOWNLOADER - QUICK START
+===========================================
+
+📌 CARA CEPAT MEMULAI:
+
+1. INSTALL:
+   - Double-click: setup.bat
+   - Tunggu sampai selesai
+
+2. INSTALL FFMPEG (untuk MP3):
+   - Double-click: install_ffmpeg.bat
+   - Tunggu download selesai
+
+3. JALANKAN APLIKASI:
+   - Double-click: run.bat
+   - Aplikasi akan terbuka
+
+4. DOWNLOAD VIDEO:
+   - Copy URL YouTube
+   - Paste di aplikasi
+   - Pilih format (MP4/MP3)
+   - Klik Download
+   - Tunggu selesai
+
+===========================================
+
+📁 FILE PENTING:
+- setup.bat          → Install aplikasi (jalankan pertama kali)
+- install_ffmpeg.bat → Install FFmpeg (untuk MP3)
+- run.bat            → Jalankan aplikasi
+- main.py            → Source code aplikasi
+- PANDUAN.md         → Panduan lengkap
+
+===========================================
+
+⚠️ TROUBLESHOOTING CEPAT:
+
+ERROR saat setup?
+→ Pastikan Python sudah terinstall
+→ Jalankan: python --version
+
+Tidak bisa download MP3?
+→ Jalankan: install_ffmpeg.bat
+
+Download gagal?
+→ Check internet connection
+→ Coba URL lain
+→ Pastikan video public
+
+Aplikasi crash?
+→ Hapus folder "venv"
+→ Jalankan setup.bat lagi
+
+===========================================
+
+✅ REQUIREMENT:
+- Windows 7/8/10/11 (32bit atau 64bit)
+- Python 3.8+
+- Internet connection
+- FFmpeg (untuk MP3)
+
+===========================================
+
+📞 BANTUAN LEBIH LANJUT:
+Buka file: PANDUAN.md
+
+===========================================
